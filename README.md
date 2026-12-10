@@ -1,16 +1,36 @@
-## Hi there 👋
+# Olá! Eu sou Igor Omelli 👋
 
-<!--
-**igoromelli2711-afk/igoromelli2711-afk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Engenharia de Software na Universidade Cruzeiro do Sul.
 
-Here are some ideas to get you started:
+💻 Desenvolvedor em formação, interessado em desenvolvimento de software, programação e tecnologia.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Sobre mim
+
+Atualmente estou no 1º semestre de Engenharia de Software e busco desenvolver minhas habilidades através de estudos e projetos práticos.
+
+Tenho interesse em aprender novas tecnologias, resolver problemas e construir soluções através da programação.
+
+## 🛠️ Tecnologias e conhecimentos
+
+- Linguagem C
+- Lógica de Programação
+- Algoritmos
+- Banco de Dados
+- Modelagem de Dados
+- SQL
+
+## 📚 Atualmente estudando
+
+- Engenharia de Software
+- Desenvolvimento de Sistemas
+- Estruturas de Dados
+- Banco de Dados
+
+## 🎯 Objetivo
+
+Evoluir como desenvolvedor, construir projetos cada vez mais completos e conquistar minha primeira oportunidade profissional na área de tecnologia.
+
+## 📫 Contato
+
+- LinkedIn: [igoromelli](https://www.linkedin.com/in/igor-omelli-1aa697344/**?utm_source=chatgpt.com)
+- Email: igoromelli2711@gmail.com
